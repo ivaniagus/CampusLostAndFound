@@ -1,0 +1,238 @@
+/* ===== SmartLiving: CampusLost & Found - Stylesheet ===== */
+
+.root {
+    -accent: #4F46E5;
+    -accent-dark: #4338CA;
+    -success: #059669;
+    -success-dark: #047857;
+    -amber: #D97706;
+    -text: #1F2937;
+    -muted: #6B7280;
+    -border: #E5E7EB;
+    -fx-font-family: "Segoe UI", "System";
+    -fx-font-size: 13px;
+}
+
+.root-pane {
+    -fx-background-color: #F3F4F8;
+}
+
+/* ----- Header ----- */
+.header {
+    -fx-background-color: linear-gradient(to right, #4338CA, #6366F1);
+    -fx-background-radius: 14;
+    -fx-padding: 18 22 18 22;
+    -fx-effect: dropshadow(gaussian, rgba(67, 56, 202, 0.30), 14, 0, 0, 4);
+}
+
+.app-title {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.app-subtitle {
+    -fx-text-fill: #E0E7FF;
+    -fx-font-size: 13px;
+}
+
+.stat-chip {
+    -fx-background-radius: 20;
+    -fx-padding: 4 14 4 14;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.stat-hilang {
+    -fx-background-color: rgba(255, 255, 255, 0.20);
+}
+
+.stat-temuan {
+    -fx-background-color: rgba(16, 185, 129, 0.55);
+}
+
+/* ----- Tab ----- */
+.tab-pane > .tab-header-area {
+    -fx-padding: 0 0 0 2;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab {
+    -fx-background-color: #E5E7EB;
+    -fx-background-radius: 10 10 0 0;
+    -fx-padding: 7 22 7 22;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab:selected {
+    -fx-background-color: white;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab .tab-label {
+    -fx-text-fill: #6B7280;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab:selected .tab-label {
+    -fx-text-fill: -accent;
+}
+
+.tab-pane > .tab-content-area {
+    -fx-background-color: transparent;
+}
+
+.tab-pane {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* ----- Card ----- */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 14;
+    -fx-padding: 18;
+    -fx-effect: dropshadow(gaussian, rgba(17, 24, 39, 0.10), 12, 0, 0, 3);
+}
+
+.card-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+
+.field-label {
+    -fx-text-fill: #374151;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.count-badge {
+    -fx-background-color: #EEF2FF;
+    -fx-text-fill: -accent;
+    -fx-background-radius: 20;
+    -fx-padding: 3 12 3 12;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.control-bar {
+    -fx-background-color: #F9FAFB;
+    -fx-border-color: -border;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 10 12 10 12;
+}
+
+/* ----- Input ----- */
+.text-field, .combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #D1D5DB;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 4 8 4 8;
+}
+
+.text-field {
+    -fx-padding: 7 10 7 10;
+}
+
+.combo-box-base {
+    -fx-padding: 2 0 2 0;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: -accent;
+    -fx-effect: dropshadow(gaussian, rgba(79, 70, 229, 0.25), 6, 0, 0, 0);
+}
+
+.combo-box:disabled {
+    -fx-opacity: 0.6;
+}
+
+/* ----- Output area ----- */
+.output-area {
+    -fx-font-family: "Consolas", "Monospaced";
+    -fx-font-size: 12px;
+    -fx-background-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.output-area .content {
+    -fx-background-color: #F9FAFB;
+    -fx-background-radius: 10;
+    -fx-border-color: -border;
+    -fx-border-radius: 10;
+    -fx-padding: 8;
+}
+
+.output-area:focused .content {
+    -fx-border-color: -accent;
+}
+
+/* ----- Buttons ----- */
+.button {
+    -fx-background-radius: 8;
+    -fx-padding: 8 18 8 18;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.btn-primary {
+    -fx-background-color: -accent;
+    -fx-text-fill: white;
+}
+
+.btn-primary:hover, .btn-primary:focused {
+    -fx-background-color: -accent-dark;
+}
+
+.btn-success {
+    -fx-background-color: -success;
+    -fx-text-fill: white;
+}
+
+.btn-success:hover, .btn-success:focused {
+    -fx-background-color: -success-dark;
+}
+
+.btn-accent {
+    -fx-background-color: -amber;
+    -fx-text-fill: white;
+}
+
+.btn-accent:hover {
+    -fx-background-color: #B45309;
+}
+
+.btn-accent:disabled {
+    -fx-background-color: #D1D5DB;
+    -fx-text-fill: #9CA3AF;
+    -fx-opacity: 1;
+}
+
+.btn-ghost {
+    -fx-background-color: #F3F4F6;
+    -fx-text-fill: #374151;
+    -fx-border-color: #D1D5DB;
+    -fx-border-radius: 8;
+}
+
+.btn-ghost:hover {
+    -fx-background-color: #E5E7EB;
+}
+
+/* ----- Dialog ----- */
+.dialog-pane {
+    -fx-background-color: white;
+}
+
+.dialog-pane .label {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 13px;
+}
+
+.dialog-pane > .button-bar > .container > .button {
+    -fx-background-color: #4F46E5;
+    -fx-text-fill: white;
+}
