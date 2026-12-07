@@ -1,6 +1,6 @@
 # SmartLiving: CampusLost & Found
 
-Aplikasi desktop JavaFX untuk mencatat barang hilang dan barang temuan di lingkungan kampus. Pengguna dapat membuat laporan, melihat daftar laporan, memantau statistik, dan memperbarui status laporan.
+Aplikasi desktop JavaFX untuk mencatat barang hilang dan barang temuan di lingkungan kampus. Pengguna dapat membuat laporan, melihat daftar laporan, dan memperbarui status laporan.
 
 ## Teknologi dan prasyarat
 - JDK 17 atau lebih baru (JavaFX 21 membutuhkan Java 17+).
@@ -34,6 +34,4 @@ mvn test
 
 Pengujian berada di `src/test/java` dan mencakup pembuatan laporan, penyimpanan, validasi, perubahan status, kasus normal, kasus batas, dan exception.
 
-## Catatan pengembangan
-- Jangan menghapus `laporan_data.dat` jika ingin mempertahankan data laporan sebelumnya.
-- Sebelum mengunggah ke GitHub, pastikan folder `target/` tidak disertakan.
+
